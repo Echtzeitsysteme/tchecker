@@ -9,7 +9,7 @@ jobs:
 
   build-and-copy-library:
     name: build TChecker
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     container: alzeha/echtzeitsysteme-tchecker-gcc:latest
     env:
       INSTALL_DIR: "install"
@@ -45,7 +45,7 @@ jobs:
 # Main idea contributed by [Maximilian Kratz] (@maxkratz)
 # Thanks for the inspiration!
   provision:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build-and-copy-library
     steps:
     - uses: actions/checkout@v6
