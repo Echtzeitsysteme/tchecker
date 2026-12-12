@@ -504,6 +504,10 @@ Lieb_et_al::check_for_outgoing_transitions(tchecker::zg::zone_t const & zone_A, 
         }
         else {
           found_cont.add_contradiction(idx_A, idx_B, *new_cont);
+          auto early = con_searcher.search_contradiction(zone_A, zone_B, trans_A, trans_B, found_cont);
+          if (!early->contradiction_free()) {
+            return early;
+          }
         }
       }
     }

@@ -98,7 +98,7 @@ Steps: 2
 <=0	<-30	<-30	
 <=40	<=0	<=0	
 <=40	<=0	<=0	
-Steps: 11
+Steps: 17
 
 First Location: <jam>
 Second Location: <until_silence>
@@ -112,7 +112,7 @@ Second Location: <call_check>
 <=0	<=0	<=0	
 <inf	<=0	<inf	
 <inf	<inf	<=0	
-Steps: 7
+Steps: 13
 
 First Location: <jam>
 Second Location: <jam>
@@ -133,26 +133,26 @@ Second Location: <ex_jam>
 <=0	<=0	<=0	
 <=781	<=0	<=0	
 <=781	<=0	<=0	
-Steps: 6
+Steps: 12
 
 First Location: <sample>
 Second Location: <sample>
 <=0	<=-781	<=-781	
 <=781	<=0	<=0	
 <=781	<=0	<=0	
-Steps: 9
+Steps: 15
 
 <=0	<=0	<=0	
 <=781	<=0	<=0	
 <=781	<=0	<=0	
-Steps: 10
+Steps: 16
 
 First Location: <call_observe>
 Second Location: <call_observe>
 <=0	<=0	<=0	
 <inf	<=0	<inf	
 <inf	<inf	<=0	
-Steps: 8
+Steps: 14
 
 First Location: <until_silence>
 Second Location: <until_silence>
@@ -172,4 +172,4 @@ Second Location: <idle>
 MEMORY_MAX_RSS  xxxx
 RELATIONSHIP_FULFILLED true
 RUNNING_TIME_SECONDS  xxxx
-VISITED_PAIR_OF_STATES 32
+VISITED_PAIR_OF_STATES 31
