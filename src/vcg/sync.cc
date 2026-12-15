@@ -77,7 +77,7 @@ sync_vc_t::revert_sync_with_urgent(tchecker::zg::const_state_sptr_t & A_state, t
     auto intermediate =
         std::make_shared<tchecker::zone_container_t<tchecker::virtual_constraint::virtual_constraint_t>>(contradiction->dim());
     auto vc = tchecker::virtual_constraint::factory(A_state->zone(), _A->get_no_of_virtual_clocks());
-    for (auto phi = contradiction->begin(); phi < contradiction->end(); phi++) {
+    for (auto phi = result->begin(); phi < result->end(); phi++) {
       auto phi_copy = tchecker::virtual_constraint::factory(**phi);
       tchecker::dbm::free_clock(phi_copy->dbm(), phi_copy->dim(), _A->get_no_of_virtual_clocks());
       vc->logic_and(phi_copy, *phi_copy);
